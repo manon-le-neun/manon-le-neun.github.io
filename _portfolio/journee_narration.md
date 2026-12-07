@@ -1,6 +1,6 @@
 ---
 title: "Narration et production du savoir scientifique (Journée d'étude, HTI2S, 1 octobre 2026) "
-excerpt: " Fonction, enjeux épistémologiques et évaluation."
+excerpt: "Fonction, enjeux épistémologiques et évaluation"
 header:
   image: "/images/journee-narration.jpeg"
   teaser: "/images/journee-narration.jpeg"
