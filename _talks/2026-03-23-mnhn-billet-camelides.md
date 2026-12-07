@@ -4,7 +4,7 @@ collection: talks
 category: media
 type: "Média"
 permalink: /talks/2026-03-23-mnhn-billet-camelides
-venue: "Muséum national d’Histoire naturelle, actualités scientifiques (interview et relecture du billet)"
+venue: "Muséum national d’Histoire naturelle, actualités scientifiques (interview, billet)"
 date: 2026-03-23
 location: "Paris, France"
 ---
