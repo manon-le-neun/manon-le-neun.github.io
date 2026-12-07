@@ -1,6 +1,7 @@
 ---
 title: "Holocene occupation of the Andean highlands: a new radiocarbon chronology for the Telarmachay rockshelter (Central Andes, Peru)"
 collection: publications
+category: manuscripts
 permalink: /publication/2023-telarmachay-radiocarbon
 date: 2023-01-01
 venue: "Quaternary Science Reviews, 312, 108146"
