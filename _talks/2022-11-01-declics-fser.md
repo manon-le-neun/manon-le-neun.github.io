@@ -1,5 +1,5 @@
 ---
-title: "Ambassadrice des ateliers Declics (2021-2022)"
+title: "Intervenante (ambassadrice) pour les ateliers Declics (2021-2022)"
 collection: talks
 category: media
 type: "Média"
