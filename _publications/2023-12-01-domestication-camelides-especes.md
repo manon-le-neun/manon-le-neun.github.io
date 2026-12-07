@@ -1,6 +1,7 @@
 ---
 title: "La domestication des camélidés sud-américains"
 collection: publications
+category: popular
 permalink: /publication/2023-domestication-camelides-especes
 date: 2023-12-01
 venue: "Espèces, n°50 (vulgarisation)"
