@@ -11,7 +11,7 @@ author_profile: true
 
 {% endif %}
 
-<h2>Conférences scientifiques</h2><hr />
+<h2>Dernières conférences scientifiques</h2><hr />
 {% for post in site.talks reversed %}
   {% if post.category != "scientific" %}{% continue %}{% endif %}
   {% include archive-single-talk.html %}
