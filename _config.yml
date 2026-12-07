@@ -23,7 +23,7 @@ repository               : "manon-le-neun/manon-le-neun.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png.jpg"
+  avatar           : "/images/profile.png.jpg"
   name             : "Manon Le Neün"
   pronouns         : # example: ""  
   bio              : "Ph.D ; Interdisciplinary research (Sciences and Technology Studies (STS) ; anthropology ; bioarchaeology)"
