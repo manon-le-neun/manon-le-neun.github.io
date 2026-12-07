@@ -1,6 +1,7 @@
 ---
 title: "Can first phalanx multivariate morphometrics help document past taxonomic diversity in South American camelids?"
 collection: publications
+category: manuscripts
 permalink: /publication/2023-first-phalanx-morphometrics
 date: 2023-01-01
 venue: "Journal of Archaeological Science: Reports, 47, 103708"
