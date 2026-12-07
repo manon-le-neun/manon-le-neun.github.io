@@ -1,6 +1,7 @@
 ---
 title: "Life History and Origin of the Camelids Provisioning a Mass Killing Sacrifice During the Chimú Period: Insight from Stable Isotopes"
 collection: publications
+category: manuscripts
 permalink: /publication/2020-camelids-chimu-sacrifice
 date: 2020-01-01
 venue: "Environmental Archaeology"
