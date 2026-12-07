@@ -1,5 +1,5 @@
 ---
-title: "[Le Neün M., Ruano-Borbalan J.-C. Les Sciences and Technology Studies (STS) en France : apprentissages interdisciplinaires et négociations d’appartenance dans un espace académique faiblement stabilisé]"
+title: "[Le Neün M., Ruano-Borbalan J.-C. Les Sciences and Technology Studies (STS) en France - apprentissages interdisciplinaires et négociations d’appartenance dans un espace académique faiblement stabilisé]"
 collection: talks
 category: scientific
 type: "Talk"
