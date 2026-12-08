@@ -6,4 +6,4 @@ header:
   teaser: "journee-narration.jpeg"
 ---
 
-Suivi de la journée d'étude sur la place de la narration dans nos processus et productions de savoir scientifique. Une réflexivité qui n'a pas été si simple ni intuitive pour moi... j'ai hâte de suivre les éléments qui naîtront de cette journée !
+Suivi de la journée d'étude sur la place de la narration dans nos processus et productions de savoir scientifique. Une réflexivité qui n'a pas été si simple pour moi. J'ai hâte de suivre les éléments qui naîtront de cette journée !
